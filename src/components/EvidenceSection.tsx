@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { filterEvidenceResults, formatPtBr } from "../data/evidenceUtils";
 import { E01_RESULTS } from "../data/labData";
 import type { EvidenceFilter, EvidenceMetric } from "../types/lab";
@@ -22,6 +22,15 @@ const METRIC_OPTIONS: ReadonlyArray<{ readonly id: EvidenceMetric; readonly labe
 export function EvidenceSection() {
   const [filter, setFilter] = useState<EvidenceFilter>("all");
   const [metric, setMetric] = useState<EvidenceMetric>("both");
+  const mathVideoRef = useRef<HTMLVideoElement>(null);
+
+  useEffect(() => {
+    const el = mathVideoRef.current;
+    if (!el) return;
+    el.defaultMuted = true;
+    el.muted = true;
+    void el.play().catch(() => {});
+  }, []);
 
   const visibleResults = filterEvidenceResults(E01_RESULTS, filter);
   const showPar10 = metric === "both" || metric === "par10";
@@ -119,6 +128,7 @@ export function EvidenceSection() {
 
         <div className="math-stage">
           <video
+            ref={mathVideoRef}
             className="math-stage-video"
             src={mathVideo}
             autoPlay
