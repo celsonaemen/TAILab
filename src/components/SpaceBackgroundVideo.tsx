@@ -10,7 +10,7 @@ export function SpaceBackgroundVideo() {
     if (!el) return;
     el.defaultMuted = true;
     el.muted = true;
-    el.playbackRate = 0.45;
+    el.playbackRate = 0.1;
     void el.play().catch(() => {});
   }, []);
 

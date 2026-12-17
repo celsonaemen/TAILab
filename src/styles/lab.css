@@ -83,43 +83,6 @@ a:hover {
     linear-gradient(180deg, rgba(5, 8, 15, 0.2), rgba(5, 8, 15, 0.48));
 }
 
-.math-stage {
-  position: relative;
-  margin-top: 40px;
-  padding: 28px;
-  border: 1px solid rgba(53, 224, 255, 0.25);
-  border-radius: 16px;
-  background: #05080f;
-  overflow: hidden;
-  isolation: isolate;
-}
-
-.math-stage-video {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
-  object-position: center;
-  opacity: 0.62;
-  filter: saturate(0.85) contrast(1.12);
-  z-index: 0;
-  pointer-events: none;
-}
-
-.math-stage-scrim {
-  position: absolute;
-  inset: 0;
-  z-index: 1;
-  pointer-events: none;
-  background: linear-gradient(180deg, rgba(5, 8, 15, 0.36), rgba(10, 16, 32, 0.54));
-}
-
-.math-stage-content {
-  position: relative;
-  z-index: 2;
-}
-
 main, header, footer {
   position: relative;
   z-index: 1;
@@ -814,11 +777,9 @@ math {
 }
 
 .eq {
-  border: 1px solid rgba(53, 224, 255, 0.22);
+  border: 1px solid var(--line);
   border-radius: 10px;
-  background: rgba(5, 8, 15, 0.62);
-  -webkit-backdrop-filter: blur(10px);
-  backdrop-filter: blur(10px);
+  background: #0a1020b0;
   padding: 18px 22px;
   margin: 14px 0;
   overflow-x: auto;

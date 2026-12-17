@@ -1,8 +1,7 @@
-import { useEffect, useRef, useState } from "react";
+import { useState } from "react";
 import { filterEvidenceResults, formatPtBr } from "../data/evidenceUtils";
 import { E01_RESULTS } from "../data/labData";
 import type { EvidenceFilter, EvidenceMetric } from "../types/lab";
-import mathVideo from "./vecteezy_close-up-of-a-pen-writing-mathematical-equations-on-paper-a_71222765.mp4";
 
 const MAX_PAR10 = 5787.24;
 
@@ -22,15 +21,6 @@ const METRIC_OPTIONS: ReadonlyArray<{ readonly id: EvidenceMetric; readonly labe
 export function EvidenceSection() {
   const [filter, setFilter] = useState<EvidenceFilter>("all");
   const [metric, setMetric] = useState<EvidenceMetric>("both");
-  const mathVideoRef = useRef<HTMLVideoElement>(null);
-
-  useEffect(() => {
-    const el = mathVideoRef.current;
-    if (!el) return;
-    el.defaultMuted = true;
-    el.muted = true;
-    void el.play().catch(() => {});
-  }, []);
 
   const visibleResults = filterEvidenceResults(E01_RESULTS, filter);
   const showPar10 = metric === "both" || metric === "par10";
@@ -126,24 +116,10 @@ export function EvidenceSection() {
           Na execução de referência atualizada, o RF-EPM tem PAR10 pior que o SBS em 14 das 18 famílias e melhor nas 4 restantes. A figura por família será publicada após a verificação dos valores brutos desta execução; os valores da execução anterior foram retirados para não misturar execuções.
         </p>
 
-        <div className="math-stage">
-          <video
-            ref={mathVideoRef}
-            className="math-stage-video"
-            src={mathVideo}
-            autoPlay
-            loop
-            muted
-            playsInline
-            preload="auto"
-            aria-hidden="true"
-          />
-          <div className="math-stage-scrim" aria-hidden="true" />
-          <div className="math-stage-content">
-            <h3>Fundamentos formais</h3>
-            <p className="mut">
-              Formulação padrão do problema de seleção de algoritmos por instância, conforme a Definição 1 do ASlib (Bischl et al., 2016) e o survey de Kerschke et al. (2019).
-            </p>
+        <h3 style={{ marginTop: 40 }}>Fundamentos formais</h3>
+        <p className="mut">
+          Formulação padrão do problema de seleção de algoritmos por instância, conforme a Definição 1 do ASlib (Bischl et al., 2016) e o survey de Kerschke et al. (2019).
+        </p>
         <div className="eq">
           <math display="block">
             <mrow>
@@ -233,8 +209,6 @@ export function EvidenceSection() {
           </math>
           <div className="cap">
             Closed Gap: 0% equivale ao SBS e +100% ao VBS. Valores negativos indicam desempenho pior que o SBS. O PAR10 de cada seletor é a média macro entre os G grupos (famílias), e o Closed Gap é calculado sobre esses valores agregados.
-          </div>
-        </div>
           </div>
         </div>
 
