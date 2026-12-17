@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>TAI Lab — Trustworthy Algorithmic Intelligence Lab</title>
+<meta name="claude:search" content="Landing page of TAI Lab, an independent research lab on algorithm selection under distribution shift. Dark space-themed site with an animated starfield, an interactive architecture diagram and charts of real SAT12-ALL baseline results. Looks like an AI research lab homepage.">
+<meta name="description" content="TAI Lab: pesquisa experimental em seleção automática de algoritmos sob mudança de distribuição.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{color-scheme:dark;--bg:#05080f;--bg2:#0a1020;--line:#1b2740;--tx:#dbe6f7;--mut:#8397b8;--cy:#35e0ff;--bl:#3b82ff;--red:#ff6b81;--grn:#4ade9c;--amb:#ffc857;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.65 "Inter",system-ui,sans-serif}
+a{color:var(--cy);text-decoration:none}a:hover{text-decoration:underline}
+:focus-visible{outline:2px solid var(--cy);outline-offset:3px}
+#sky{position:fixed;inset:0;width:100%;height:100%;z-index:0}
+main,header,footer{position:relative;z-index:1}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:#05080fcc;backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:22px;align-items:center;height:54px;overflow-x:auto;white-space:nowrap}
+nav b{font:600 15px "JetBrains Mono",ui-monospace,monospace;color:var(--cy);margin-right:auto}
+nav a{color:var(--mut);font-size:14px}
+.mono{font-family:"JetBrains Mono",ui-monospace,monospace}
+.eyebrow{font:12px/1 "JetBrains Mono",ui-monospace,monospace;letter-spacing:.18em;text-transform:uppercase;color:var(--cy)}
+h1{font-size:clamp(52px,11vw,120px);line-height:.95;margin:.25em 0 0;letter-spacing:-.04em;background:linear-gradient(180deg,#fff,#7fb4ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+h2{font-size:clamp(28px,4.5vw,42px);letter-spacing:-.02em;margin:.3em 0 .4em;line-height:1.15}
+h3{margin:0 0 6px;font-size:18px}
+p{margin:.6em 0}.mut{color:var(--mut)}
+section{padding:96px 0;border-top:1px solid var(--line)}
+.hero{min-height:92vh;display:flex;align-items:center;padding:60px 0;border:0}
+.hero .grid{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center}
+.sub{font-size:clamp(18px,2.4vw,24px);color:var(--cy);margin:.4em 0 1em}
+.lead{font-size:clamp(20px,2.6vw,28px);line-height:1.35;max-width:640px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 18px}
+.btn{padding:12px 20px;border:1px solid var(--bl);border-radius:8px;color:var(--tx);font-weight:600;font-size:15px}
+.btn.p{background:linear-gradient(90deg,var(--bl),#1fb6e8);border-color:transparent;color:#02050c}
+.btn:hover{text-decoration:none;filter:brightness(1.15)}
+.badge{display:inline-block;border:1px solid var(--line);border-radius:99px;padding:4px 12px;font-size:12.5px;color:var(--mut)}
+.quote{border-left:3px solid var(--cy);padding:6px 0 6px 20px;font-size:clamp(18px,2.2vw,23px);color:#eaf2ff;max-width:860px}
+.axes{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:40px;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.axes>div{padding:26px;background:#0a102080}.axes>div+div{border-left:1px solid var(--line)}
+.axes .k{font:700 44px/1 "JetBrains Mono",monospace;color:var(--bl);opacity:.9}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:30px}
+.panel{border:1px solid var(--line);border-radius:12px;padding:26px;background:#0a1020b0}
+.panel ul{margin:10px 0 0;padding-left:18px;color:var(--mut)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:14px 0}
+.stats div{border:1px solid var(--line);border-radius:8px;padding:10px 12px}
+.stats b{display:block;font:700 22px "JetBrains Mono",monospace;color:var(--cy)}.stats span{font-size:12px;color:var(--mut)}
+.flow{display:flex;flex-wrap:wrap;gap:8px;margin:28px 0 14px}
+.flow button{flex:1 1 150px;background:#0a1020;border:1px solid var(--line);border-radius:8px;color:var(--tx);padding:14px 10px;font:600 13px "JetBrains Mono",monospace;cursor:pointer;position:relative}
+.flow button[aria-pressed=true]{border-color:var(--cy);box-shadow:0 0 0 1px var(--cy) inset,0 0 24px #35e0ff22}
+.flow button:not(:last-child)::after{content:"→";position:absolute;right:-13px;top:50%;transform:translateY(-50%);color:var(--mut);z-index:1}
+#flowinfo{min-height:86px;border:1px dashed var(--line);border-radius:10px;padding:16px 20px;color:var(--mut)}
+.cats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:20px}
+.cats div{padding:12px 14px;border-left:2px solid var(--bl);background:#0a102080;font-size:14px}
+.cats small{display:block;color:var(--mut)}
+.chart{margin:26px 0;overflow-x:auto}
+.row{display:grid;grid-template-columns:150px 1fr 90px;gap:12px;align-items:center;margin:7px 0;min-width:520px;font-size:14px}
+.bar{height:20px;border-radius:4px;position:relative;background:#0f1930}
+.bar i{display:block;height:100%;border-radius:4px}
+.row em{font:13px "JetBrains Mono",monospace;font-style:normal;text-align:right}
+.gap{min-width:640px}
+.gap .grp{margin:18px 0 4px;font:12px "JetBrains Mono",monospace;color:var(--mut)}
+.dv{height:14px;position:relative;background:linear-gradient(90deg,transparent calc(50% - .5px),#2a3a5c calc(50% - .5px),#2a3a5c calc(50% + .5px),transparent 0)}
+.dv i{position:absolute;top:0;height:100%;border-radius:3px}
+table{border-collapse:collapse;width:100%;font-size:14px;margin:14px 0}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line)}th{color:var(--mut);font-weight:500}
+td.n,th.n{text-align:right;font-family:"JetBrains Mono",monospace}
+.note{border:1px solid #5c4a1c;background:#ffc85712;border-radius:10px;padding:14px 18px;color:#f1d9a0;font-size:14.5px}
+.tl{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px;position:relative}
+.tl::before{content:"";position:absolute;left:0;right:0;top:9px;height:2px;background:linear-gradient(90deg,var(--grn),var(--cy) 40%,#34456b)}
+.tl>div{padding-top:34px;position:relative}
+.tl>div::before{content:"";position:absolute;top:2px;left:0;width:16px;height:16px;border-radius:50%;background:var(--bg);border:3px solid var(--cy)}
+.tl .done::before{background:var(--grn);border-color:var(--grn)}.tl .fut::before{border-color:#4a5d86}
+.tag{font:11px "JetBrains Mono",monospace;letter-spacing:.1em;text-transform:uppercase;padding:2px 8px;border-radius:4px;border:1px solid}
+.q{background:radial-gradient(ellipse at 80% 0,#3b2a7a33,transparent 60%)}
+.links{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:24px}
+.links a{display:block;padding:14px 18px;border:1px solid var(--line);border-radius:10px;color:var(--tx)}
+.links a small{display:block;color:var(--mut);font-size:12.5px}
+footer{padding:50px 0 70px;border-top:1px solid var(--line);color:var(--mut);font-size:14px}
+#cmf{background:none;border:0;color:#1d2a47;font-size:13px;cursor:pointer;padding:6px;margin-left:6px;transition:color .6s}
+#cmf:hover,#cmf:focus-visible{color:var(--amb)}
+#toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translate(-50%,30px);opacity:0;pointer-events:none;max-width:min(92vw,460px);background:#0d1630;border:1px solid var(--amb);border-radius:10px;padding:14px 18px;font-size:14px;transition:.5s;z-index:9}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+svg text{font-family:"JetBrains Mono",ui-monospace,monospace}
+@media(max-width:820px){.hero .grid,.two,.axes,.tl,.cats,.links{grid-template-columns:1fr}.axes>div+div{border-left:0;border-top:1px solid var(--line)}.stats{grid-template-columns:repeat(2,1fr)}.tl::before{display:none}.flow button::after{display:none}section{padding:70px 0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+math{font-size:1.22em;color:#eaf2ff;font-family:"STIX Two Math","Cambria Math","Latin Modern Math",math,serif}
+.eq{border:1px solid var(--line);border-radius:10px;background:#0a1020b0;padding:18px 22px;margin:14px 0;overflow-x:auto}
+.eq .cap{font:12px "JetBrains Mono",monospace;color:var(--mut);margin-top:6px}
+.fig{margin:26px 0;overflow-x:auto}.fig svg{min-width:680px;width:100%;height:auto}
+.leg{display:flex;gap:18px;flex-wrap:wrap;font-size:13px;color:var(--mut);margin:8px 0}.leg i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px}
+</style>
+</head>
+<body>
+<canvas id="sky" aria-hidden="true"></canvas>
+<nav aria-label="Principal"><div class="wrap"><b>◆ TAI Lab</b><a href="#research">Research</a><a href="#domains">Domains</a><a href="#architecture">Architecture</a><a href="#evidence">Evidence</a><a href="#roadmap">Roadmap</a><a href="#docs">Docs</a><a href="#collab">Collaborate</a></div></nav>
+
+<header class="hero"><div class="wrap grid">
+<div>
+<span class="eyebrow">Independent research lab · in development</span>
+<h1>TAI Lab</h1>
+<p class="sub mono">Trustworthy Algorithmic Intelligence Lab</p>
+<p class="lead">Investigating intelligent algorithm selection under distribution shift.</p>
+<p class="mut" style="max-width:600px">Pesquisa experimental em seleção automática de algoritmos, inteligência artificial confiável e métodos de decisão computacional, investigando a complementaridade entre aprendizado de máquina, modelos de linguagem e métodos clássicos.</p>
+<div class="btns"><a class="btn p" href="#research">Research Overview</a><a class="btn" href="#evidence">Explore Experiments</a><a class="btn" href="https://github.com/celsonaemen/interestelar-lab" rel="noopener">GitHub ↗</a></div>
+<span class="badge">Laboratório independente de pesquisa em desenvolvimento</span>
+</div>
+<svg id="sel" viewBox="0 0 400 340" role="img" aria-label="Diagrama: uma instância entra em um seletor que escolhe entre três algoritmos">
+<g stroke-width="1.5" fill="none" id="paths"></g>
+<g id="hub"><circle cx="150" cy="170" r="38" fill="#0a1020" stroke="#35e0ff"/><circle cx="150" cy="170" r="52" fill="none" stroke="#35e0ff" stroke-opacity=".25" stroke-dasharray="3 6"><animateTransform attributeName="transform" type="rotate" from="0 150 170" to="360 150 170" dur="30s" repeatCount="indefinite"/></circle><text x="150" y="168" text-anchor="middle" fill="#dbe6f7" font-size="11">selector</text><text x="150" y="183" text-anchor="middle" fill="#8397b8" font-size="9">π(x)</text></g>
+<g><circle cx="30" cy="170" r="14" fill="#0a1020" stroke="#8397b8"/><text x="30" y="203" text-anchor="middle" fill="#8397b8" font-size="10">instance</text><path d="M44 170H98" stroke="#8397b8" stroke-dasharray="4 4"/></g>
+<g id="algos"></g>
+</svg>
+</div></header>
+
+<main>
+<section id="research"><div class="wrap">
+<span class="eyebrow">Scientific research</span>
+<h2>A pergunta central</h2>
+<p class="quote">Em que condições as representações e decisões produzidas por Large Language Models oferecem informação complementar aos seletores clássicos na seleção de algoritmos para problemas combinatórios, sob mudança de distribuição e restrições de orçamento computacional, considerando a qualidade da solução e o custo total da decisão?</p>
+<div class="axes">
+<div><div class="k">A</div><h3>Generalization under Distribution Shift</h3><p class="mut">Como o desempenho do seletor se degrada quando a instância pertence a uma família nunca vista no treino. Avaliado com Leave-One-Group-Out por família semântica.</p></div>
+<div><div class="k">B</div><h3>Complementarity: Classical × LLMs</h3><p class="mut">Se LLMs trazem informação que os seletores clássicos não capturam, isoladamente ou em estratégias híbridas.</p></div>
+<div><div class="k">C</div><h3>Operational Viability &amp; Decision Cost</h3><p class="mut">Seleção só vale se o tempo de features, de decisão e de resolução, somados, vencem a alternativa mais simples (PAR10 total).</p></div>
+</div></div></section>
+
+<section id="domains"><div class="wrap">
+<span class="eyebrow">Experimental domains</span>
+<h2>Dois domínios, mantidos separados</h2>
+<div class="two">
+<div class="panel"><h3>TSP — Traveling Salesperson Problem</h3>
+<p class="mut">Otimização combinatória clássica, usada como domínio de fundação da plataforma.</p>
+<div class="stats" style="grid-template-columns:repeat(3,1fr)"><div><b>240</b><span>instâncias (v2b)</span></div><div><b>4</b><span>famílias</span></div><div><b>6</b><span>solvers</span></div></div>
+<ul><li>Avaliação LOFO (leave-one-family-out) por família de instâncias</li><li>Baselines RF/GBDT, SBS e seletores baseados em LLM</li><li>Limitação: apenas um piloto pequeno com Gemini (n=4); a comparação completa com LLMs reais não foi feita</li></ul></div>
+<div class="panel"><h3>SAT12-ALL — ASlib benchmark</h3>
+<p class="mut">Seleção de algoritmos para SAT, com dados oficiais do ASlib congelados com manifesto SHA-256.</p>
+<div class="stats"><div><b>1.614</b><span>instâncias</span></div><div><b>50.034</b><span>execuções</span></div><div><b>31</b><span>solvers</span></div><div><b>115</b><span>features</span></div></div>
+<ul><li>18 famílias semânticas elegíveis (1.469 instâncias) na avaliação principal</li><li>Baselines clássicos, generalização OOD e custo total da decisão (PAR10)</li><li>Cutoff de 1.200 s; PAR10 = 12.000 s em censura</li></ul></div>
+</div>
+<p class="mut" style="margin-top:20px">Os resultados de um domínio nunca são apresentados como resultados do outro. A seção de evidências abaixo refere-se exclusivamente ao SAT12-ALL.</p>
+</div></section>
+
+<section id="architecture"><div class="wrap">
+<span class="eyebrow">Experimental architecture</span>
+<h2>Do problema à evidência</h2>
+<p class="mut">Clique em cada etapa do fluxo.</p>
+<div class="flow" id="flow" role="group" aria-label="Etapas do pipeline"></div>
+<div id="flowinfo" aria-live="polite"></div>
+<div class="cats">
+<div>Classical Algorithm Selectors<small>SBS, VBS, Random</small></div>
+<div>Machine Learning<small>RF, GBDT (classificação e EPM)</small></div>
+<div>Large Language Models<small>piloto TSP; SAT12 planejado</small></div>
+<div>Hybrid Selection<small>em investigação, não implementado no SAT12</small></div>
+<div>Evaluation Engine<small>aslib_evaluator.py</small></div>
+<div>Reproducibility &amp; Evidence<small>manifesto SHA-256, seeds, JSON bruto</small></div>
+</div></div></section>
+
+<section id="evidence"><div class="wrap">
+<span class="eyebrow">Experimental evidence · SAT12-ALL</span>
+<h2>O que foi observado</h2>
+<p>Resultados dos baselines clássicos, gerados em 2026-12-15 (UTC) pelo runner determinístico do laboratório. <b>Nenhum resultado de LLM é apresentado:</b> a Etapa 5 não foi iniciada.</p>
+<h3 style="margin-top:34px">E01 · 18 famílias, Leave-One-Group-Out (experimento primário)</h3>
+<p class="mut">PAR10 total macro, em segundos. Menor é melhor. VBS é o oráculo retrospectivo; SBS é o melhor solver único do treino.</p>
+<div class="chart" id="c1" role="img" aria-label="Gráfico de barras do PAR10 por seletor no experimento E01"></div>
+<h3 style="margin-top:34px">Closed Gap macro por experimento</h3>
+<p class="mut">0% = SBS, +100% = VBS. Barras à esquerda do eixo indicam desempenho <b>pior que o SBS</b>.</p>
+<div class="chart"><div class="gap" id="c2" role="img" aria-label="Closed Gap por experimento e seletor"></div></div>
+<h3 style="margin-top:40px">Por família: onde o ML perde para o SBS</h3>
+<p class="mut">PAR10 total médio por família semântica no E01 (escala logarítmica). Cada família foi excluída do treino e usada como teste. O RF-EPM supera o SBS em 6 das 18 famílias e perde em 12.</p>
+<div class="leg"><span><i style="background:#4ade9c"></i>VBS</span><span><i style="background:#3b82ff"></i>SBS</span><span><i style="background:#ff6b81"></i>RF-EPM pior que SBS</span><span><i style="background:#35e0ff"></i>RF-EPM melhor que SBS</span></div>
+<div class="fig"><svg id="fam" viewBox="0 0 760 490" role="img" aria-label="PAR10 por família semântica: VBS, SBS e RF-EPM"></svg></div>
+<h3 style="margin-top:40px">Fundamentos formais</h3>
+<p class="mut">A formulação segue a definição de seleção de algoritmo por instância usada no ASlib [1] e na revisão de Kerschke et al. [2].</p>
+<div class="eq"><math display="block"><mrow><mi>s</mi><mo>:</mo><mi mathvariant="script">I</mi><mo>&#x2192;</mo><mi mathvariant="script">A</mi><mo>,</mo><mspace width="1.5em"/><msup><mi>s</mi><mo>*</mo></msup><mo>=</mo><munder><mi>arg&#x2009;min</mi><mi>s</mi></munder><msub><mi mathvariant="double-struck">E</mi><mrow><mi>i</mi><mo>&#x223C;</mo><mi mathvariant="script">D</mi></mrow></msub><mo>[</mo><mi>m</mi><mo>(</mo><mi>i</mi><mo>,</mo><mi>s</mi><mo>(</mo><mi>i</mi><mo>)</mo><mo>)</mo><mo>]</mo></mrow></math><div class="cap">Problema de seleção por instância: mapear cada instância i para um algoritmo (solver) que minimize a métrica de desempenho m esperada sob a distribuição D.</div></div>
+<div class="eq"><math display="block"><mrow><msub><mi>a</mi><mtext>SBS</mtext></msub><mo>=</mo><munder><mi>arg&#x2009;min</mi><mrow><mi>a</mi><mo>&#x2208;</mo><mi mathvariant="script">A</mi></mrow></munder><mfrac><mn>1</mn><mrow><mo>|</mo><msub><mi mathvariant="script">I</mi><mtext>treino</mtext></msub><mo>|</mo></mrow></mfrac><munder><mo>&#x2211;</mo><mrow><mi>i</mi><mo>&#x2208;</mo><msub><mi mathvariant="script">I</mi><mtext>treino</mtext></msub></mrow></munder><mi>m</mi><mo>(</mo><mi>i</mi><mo>,</mo><mi>a</mi><mo>)</mo><mo>,</mo><mspace width="1.5em"/><msub><mi>m</mi><mtext>VBS</mtext></msub><mo>(</mo><mi>i</mi><mo>)</mo><mo>=</mo><munder><mi>min</mi><mrow><mi>a</mi><mo>&#x2208;</mo><mi mathvariant="script">A</mi></mrow></munder><mi>m</mi><mo>(</mo><mi>i</mi><mo>,</mo><mi>a</mi><mo>)</mo></mrow></math><div class="cap">SBS: melhor solver único no treino. VBS: oráculo que escolhe, para cada instância, o melhor solver a posteriori.</div></div>
+<div class="eq"><math display="block"><mrow><mover><mi>s</mi><mo>^</mo></mover><mo>(</mo><mi>i</mi><mo>)</mo><mo>=</mo><munder><mi>arg&#x2009;min</mi><mrow><mi>a</mi><mo>&#x2208;</mo><mi mathvariant="script">A</mi></mrow></munder><msub><mover><mi>m</mi><mo>^</mo></mover><mi>a</mi></msub><mo>(</mo><mi>&#x3C6;</mi><mo>(</mo><mi>i</mi><mo>)</mo><mo>)</mo></mrow></math><div class="cap">Empirical Performance Models (RF-EPM, GBDT-EPM): um regressor por solver prevê o desempenho a partir das 115 features &#x3C6;(i); escolhe-se o menor valor previsto. Os classificadores (RF/GBDT Classifier) predizem o índice do solver diretamente.</div></div>
+<div class="eq"><math display="block"><mrow><mo>&#x2200;</mo><mi>g</mi><mo>&#x2208;</mo><mi mathvariant="script">G</mi><mo>:</mo><mspace width="1em"/><msub><mi mathvariant="script">I</mi><mtext>treino</mtext></msub><mo>=</mo><mi mathvariant="script">I</mi><mo>&#x2216;</mo><msub><mi mathvariant="script">I</mi><mi>g</mi></msub><mo>,</mo><mspace width="1em"/><msub><mi mathvariant="script">I</mi><mtext>teste</mtext></msub><mo>=</mo><msub><mi mathvariant="script">I</mi><mi>g</mi></msub></mrow></math><div class="cap">Leave-One-Group-Out (LOGO): cada família semântica g é excluída do treino e usada como teste, o que simula uma mudança de distribuição (OOD).</div></div>
+<p class="mut" style="font-size:13.5px"><b>Referências.</b> [1] Bischl et al., <a href="https://arxiv.org/abs/1506.02465" rel="noopener">ASlib: A Benchmark Library for Algorithm Selection</a>, Artificial Intelligence 237 (2016), 41–58. [2] Kerschke, Hoos, Neumann, Trautmann, <a href="https://arxiv.org/abs/1811.11597" rel="noopener">Automated Algorithm Selection: Survey and Perspectives</a>, Evolutionary Computation 27(1) (2019), 3–45. [3] Rice, The Algorithm Selection Problem, Advances in Computers 15 (1976). [4] Xu et al., SATzilla: Portfolio-based Algorithm Selection for SAT, JAIR 32 (2008). [5] Hutter et al., Algorithm Runtime Prediction: Methods &amp; Evaluation, Artificial Intelligence 206 (2014).</p>
+<h3 style="margin-top:40px">Métricas</h3>
+<div class="eq"><math display="block"><mrow><msub><mi>PAR10</mi><mtext>total</mtext></msub><mo>(</mo><mi>s</mi><mo>,</mo><mi>I</mi><mo>)</mo><mo>=</mo><mrow><mo>{</mo><mtable columnalign="left left"><mtr><mtd><msub><mi>t</mi><mtext>features</mtext></msub><mo>+</mo><msub><mi>t</mi><mtext>decision</mtext></msub><mo>+</mo><msub><mi>t</mi><mtext>solver</mtext></msub></mtd><mtd><mtext>se </mtext><mo>&#x2264;</mo><mtext> 1.200 s</mtext></mtd></mtr><mtr><mtd><mn>12.000</mn><mtext> s</mtext></mtd><mtd><mtext>caso contrário (censura, </mtext><mn>10</mn><mo>&#xD7;</mo><mtext> cutoff)</mtext></mtd></mtr></mtable></mrow></mrow></math><div class="cap">Custo total da decisão: extração de features, inferência do seletor e execução do solver escolhido.</div></div>
+<div class="eq"><math display="block"><mrow><mi>CG</mi><mo>=</mo><mfrac><mrow><msub><mi>PAR10</mi><mtext>SBS</mtext></msub><mo>&#x2212;</mo><msub><mi>PAR10</mi><mtext>seletor</mtext></msub></mrow><mrow><msub><mi>PAR10</mi><mtext>SBS</mtext></msub><mo>&#x2212;</mo><msub><mi>PAR10</mi><mtext>VBS</mtext></msub></mrow></mfrac><mo>&#xD7;</mo><mn>100</mn><mo>%</mo></mrow></math><div class="cap">Closed Gap: 0% equivale ao SBS e +100% ao VBS. Valores negativos indicam desempenho pior que o SBS. Média macro sobre os G grupos (famílias).</div></div>
+<table><thead><tr><th>Seletor</th><th>O que faz</th></tr></thead><tbody>
+<tr><td>SBS</td><td>Single Best Solver: o melhor solver único no treino do fold. Custo de decisão zero.</td></tr>
+<tr><td>VBS</td><td>Virtual Best Solver: escolha perfeita a posteriori. Limite inferior teórico, não implementável.</td></tr>
+<tr><td>RF Classifier / GBDT Classifier</td><td>Preveem diretamente qual solver escolher a partir das 115 features.</td></tr>
+<tr><td>RF-EPM / GBDT-EPM</td><td>Empirical Performance Models: regridem o tempo de cada solver e escolhem o menor previsto.</td></tr>
+<tr><td>Random</td><td>Escolha uniforme. Referência de piso.</td></tr></tbody></table>
+<p><b>Achado observado:</b> em validação cruzada oficial (com 298 violações nominais de duplicatas entre folds) os seletores de ML chegam a +69,7% de Closed Gap; sob deslocamento de distribuição, ficam abaixo do SBS em todos os cenários OOD avaliados.</p>
+<div class="note"><b>Limitações.</b> Folds LOGO/CV não são estatisticamente independentes; p-valores (Wilcoxon, Holm) e Cliff’s δ são evidência complementar. E01b (6 grupos) é exploratório e E02 (3 grupos) não tem teste de hipóteses. Estes números não dizem nada sobre LLMs: apenas estabelecem uma linha de base não trivial.</div>
+</div></section>
+
+<section id="roadmap"><div class="wrap">
+<span class="eyebrow">Research roadmap</span>
+<h2>Três etapas</h2>
+<div class="tl">
+<div class="done"><span class="tag" style="color:var(--grn)">Concluída</span><h3 style="margin-top:10px">Stage 1 — Classical Algorithm Selection</h3><p class="mut">Fundação experimental, TSP, SAT12-ALL, datasets, baselines e métricas.</p></div>
+<div><span class="tag" style="color:var(--cy)">Planejada</span><h3 style="margin-top:10px">Stage 2 — LLM-Augmented Selection</h3><p class="mut">Seleção direta, ranking, representações semânticas, estratégias híbridas, generalização OOD e custo operacional. <b>A Etapa 5 do protocolo ainda não foi iniciada.</b></p></div>
+<div class="fut"><span class="tag" style="color:var(--mut)">Perspectiva</span><h3 style="margin-top:10px">Stage 3 — Quantum &amp; Hybrid</h3><p class="mut">Direção de pesquisa futura, descrita abaixo.</p></div>
+</div></div></section>
+
+<section id="quantum" class="q"><div class="wrap">
+<span class="eyebrow" style="color:#a78bfa">Research direction · future research</span>
+<h2>Perspectiva quântica</h2>
+<p class="quote" style="border-color:#a78bfa">Can intelligent algorithm selection identify when classical, quantum, or hybrid approaches are most suitable for combinatorial optimization problems?</p>
+<div class="cats" style="margin-top:28px">
+<div style="border-color:#a78bfa">Formulações QUBO / Ising</div><div style="border-color:#a78bfa">Simulação quântica</div><div style="border-color:#a78bfa">Comparação com métodos clássicos</div>
+<div style="border-color:#a78bfa">Algoritmos híbridos clássico-quânticos</div><div style="border-color:#a78bfa">Restrições de hardware</div><div style="border-color:#a78bfa">Avaliação de custo total</div></div>
+<div class="note" style="margin-top:22px">Esta é uma hipótese de pesquisa. Nenhum experimento quântico foi executado, não há acesso a hardware quântico e não se declara vantagem quântica. Há interesse em investigar colaboração e uso de infraestrutura quântica associada ao ITA, sem qualquer acesso confirmado.</div>
+</div></section>
+
+<section id="docs"><div class="wrap">
+<span class="eyebrow">Documentation &amp; open research</span>
+<h2>Tudo no repositório</h2>
+<div class="links" id="links"></div>
+</div></section>
+
+<section id="collab"><div class="wrap">
+<span class="eyebrow">Academic collaboration</span>
+<h2>Research is stronger through collaboration.</h2>
+<p class="lead" style="font-size:20px">The TAI Lab seeks academic collaboration to investigate trustworthy algorithm selection, machine learning, combinatorial optimization, and emerging classical-quantum computing approaches.</p>
+<p class="mut">O TAI Lab busca colaboração acadêmica para aprofundar investigações em seleção inteligente de algoritmos, aprendizado de máquina, otimização combinatória e abordagens emergentes de computação clássica e quântica.</p>
+<p><span class="badge">Iniciativa independente. Não é um laboratório oficialmente vinculado ao ITA.</span></p>
+<div class="btns"><a class="btn p" href="https://github.com/celsonaemen/interestelar-lab" rel="noopener">github.com/celsonaemen/interestelar-lab ↗</a></div>
+</div></section>
+</main>
+
+<footer><div class="wrap">TAI Lab · Trustworthy Algorithmic Intelligence Lab · Celso Naemen, 2026<button id="cmf" aria-label="Uma estrela escondida">✦</button></div></footer>
+<div id="toast" role="status"></div>
+
+<script>
+const $=s=>document.querySelector(s);
+const NS="http://www.w3.org/2000/svg";
+// ---- starfield ----
+const cv=$("#sky"),cx=cv.getContext("2d");let W,H,stars=[],mx=-999,my=-999;
+const still=matchMedia("(prefers-reduced-motion:reduce)").matches;
+function size(){const d=devicePixelRatio||1;W=innerWidth;H=innerHeight;cv.width=W*d;cv.height=H*d;cx.setTransform(d,0,0,d,0,0);
+stars=Array.from({length:Math.min(220,W*H/6000|0)},()=>({x:Math.random()*W,y:Math.random()*H,r:Math.random()*1.2+.2,p:Math.random()*6.3,v:Math.random()*.15+.02,n:Math.random()<.12}))}
+addEventListener("resize",size);addEventListener("pointermove",e=>{mx=e.clientX;my=e.clientY});size();
+function frame(t){cx.clearRect(0,0,W,H);
+for(const s of stars){if(!still){s.y-=s.v;if(s.y<0){s.y=H;s.x=Math.random()*W}}
+cx.globalAlpha=.35+.5*Math.sin(t/900+s.p)**2;cx.fillStyle=s.n?"#35e0ff":"#dbe6f7";cx.beginPath();cx.arc(s.x,s.y,s.r,0,6.3);cx.fill()}
+cx.globalAlpha=1;
+const near=stars.filter(s=>s.n&&Math.hypot(s.x-mx,s.y-my)<170);
+for(let i=0;i<near.length;i++)for(let j=i+1;j<near.length;j++){const a=near[i],b=near[j];if(Math.hypot(a.x-b.x,a.y-b.y)<170){cx.strokeStyle="#35e0ff55";cx.beginPath();cx.moveTo(a.x,a.y);cx.lineTo(b.x,b.y);cx.stroke()}}
+if(!still)requestAnimationFrame(frame)}
+requestAnimationFrame(frame);
+// ---- hero selector ----
+const algos=[["CDCL",60],["Local search",170],["Portfolio",280]];
+const gA=$("#algos"),gP=$("#paths");let ps=[];
+algos.forEach(([n,y],i)=>{const p=document.createElementNS(NS,"path");p.setAttribute("d",`M188 170C250 170 250 ${y} 310 ${y}`);p.setAttribute("stroke","#26365a");gP.append(p);ps.push(p);
+gA.insertAdjacentHTML("beforeend",`<circle cx="318" cy="${y}" r="9" fill="#0a1020" stroke="#3b82ff"/><text x="336" y="${y+4}" fill="#8397b8" font-size="11">${n}</text>`)});
+let k=0;function pick(){ps.forEach((p,i)=>{p.setAttribute("stroke",i===k?"#35e0ff":"#26365a");p.setAttribute("stroke-width",i===k?2.5:1.5)});
+gA.querySelectorAll("circle").forEach((c,i)=>c.setAttribute("fill",i===k?"#35e0ff":"#0a1020"));k=(k+1)%3}
+pick();if(!still)setInterval(pick,1800);
+// ---- architecture ----
+const steps=[["Problem Instances","Instâncias SAT (ASlib) e TSP 2D, agrupadas por família semântica para a avaliação OOD."],
+["Feature Extraction","115 features do SAT12-ALL, com custo de extração cobrado (default_steps). Política explícita de dados ausentes."],
+["Algorithm Selection","SBS, Random, RF, GBDT e EPMs. Seletores com LLM e híbridos fazem parte da Etapa 5, ainda não iniciada."],
+["Solver Execution","31 solvers SAT com tempos pré-computados do ASlib; no TSP, 6 solvers executados."],
+["Verification","Auditoria de vazamento por fold, integridade do banco e testes automatizados."],
+["Metrics & Evidence","PAR10 total (features + decisão + solver), Closed Gap e JSON bruto versionado."]];
+const fl=$("#flow");steps.forEach(([n,d],i)=>{const b=document.createElement("button");b.textContent=n;b.setAttribute("aria-pressed",i===0);
+b.onclick=()=>{fl.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed","false"));b.setAttribute("aria-pressed","true");$("#flowinfo").textContent=d};fl.append(b)});
+$("#flowinfo").textContent=steps[0][1];
+// ---- charts ----
+const e01=[["VBS (oráculo)",296.80,"#4ade9c"],["SBS",3242.06,"#3b82ff"],["RF-EPM",3928.51,"#ff6b81"],["RF Classifier",4187.08,"#ff6b81"],["GBDT-EPM",4202.06,"#ff6b81"],["Random",5563.08,"#6b7a99"]];
+const fmt=(v,d=1)=>v.toLocaleString("pt-BR",{minimumFractionDigits:d,maximumFractionDigits:d});
+$("#c1").innerHTML=e01.map(([n,v,c])=>`<div class="row"><span>${n}</span><div class="bar"><i style="width:${v/5563.08*100}%;background:${c}"></i></div><em>${fmt(v,2)} s</em></div>`).join("");
+const gap=[["CV oficial (in-dist.)",[69.6,69.7,55.5]],["E01 · 18 famílias",[-23.3,-32.1,-32.6]],["E06 · sem k-SAT uniforme",[-29.3,-29.8,-12.8]],["E01b · 6 super-famílias (expl.)",[-44.4,-56.8,-55.5]],["E02 · cross-track (3)",[-44.1,-87.5,-41.6]]];
+const sel=["RF-EPM","RF Classifier","GBDT-EPM"],col=["#35e0ff","#3b82ff","#a78bfa"];
+$("#c2").innerHTML=gap.map(([g,vs])=>`<div class="grp">${g}</div>`+vs.map((v,i)=>{const w=Math.abs(v)/100*50;const st=v<0?`right:50%;width:${w}%;background:${col[i]}`:`left:50%;width:${w}%;background:${col[i]}`;
+return `<div class="row" style="grid-template-columns:110px 1fr 70px;margin:3px 0"><span>${sel[i]}</span><div class="dv"><i style="${st}"></i></div><em>${v>0?"+":""}${fmt(v).replace(".",",")}%</em></div>`}).join("")).join("");
+// ---- per-family figure (E01, eligible_population) ----
+const fam=[["sgen_crafted_hard",46.2,2048.1,5078.3,37],["ramsey_vanderwaerden_coloring",56.9,3045.2,5969.8,73],["cryptography_hash_cipher",240.5,2163.8,5047.2,88],["parity_games",42.0,198.3,1976.6,25],["pebbling_pigeonhole_ordering",5.9,5429.9,6772.4,51],["rbsat_random_csp",71.4,7604.0,8484.2,40],["random_uniform_ksat",84.1,3989.4,4836.8,508],["battleship_puzzle",20.4,3510.5,4262.7,21],["xor_mod2_tseitin_urquhart",617.3,3247.3,3843.6,91],["hardware_equivalence_checking",1342.7,2468.8,2812.8,38],["quasigroup_latin_square",182.2,3791.5,4052.9,62],["hardware_bmc_verification",300.7,1404.6,1592.0,157],["subgraph_isomorphism_sgi",121.1,4918.3,4917.2,60],["random_2plusp_sat",52.2,4753.4,4643.1,36],["ai_planning",862.6,2940.0,2619.4,76],["software_verification_termination",428.0,1051.8,705.0,62],["bioinformatics_haplotyping",69.7,1271.2,655.9,22],["diagnosis_abduction",798.5,4521.2,2443.3,22]];
+const X=v=>250+(Math.log10(v)-.5)*(490/3.5);let sv="";
+[10,100,1000,10000].forEach(t=>{sv+=`<line x1="${X(t)}" x2="${X(t)}" y1="18" y2="458" stroke="#1b2740"/><text x="${X(t)}" y="478" text-anchor="middle" fill="#8397b8" font-size="11">${t.toLocaleString("pt-BR")} s</text>`});
+fam.forEach(([n,v,s,r,c],i)=>{const y=34+i*24,bad=r>s,col=bad?"#ff6b81":"#35e0ff";
+sv+=`<text x="240" y="${y+4}" text-anchor="end" fill="#dbe6f7" font-size="11">${n.replace(/_/g," ")} (${c})</text><line x1="${X(s)}" x2="${X(r)}" y1="${y}" y2="${y}" stroke="${col}" stroke-width="2.5" stroke-opacity=".7"/><circle cx="${X(v)}" cy="${y}" r="4.5" fill="#4ade9c"/><circle cx="${X(s)}" cy="${y}" r="5" fill="#3b82ff"/><circle cx="${X(r)}" cy="${y}" r="4.5" fill="${col}"/>`});
+$("#fam").innerHTML=sv;
+// ---- docs ----
+const R="https://github.com/celsonaemen/interestelar-lab/blob/HEAD/";
+[["README","README.md","Visão geral e execução"],["Protocolo experimental","docs/14_experimental_protocol.md","SAT12-ALL v1.0 Rev. 1"],["Pergunta e hipóteses","docs/13_research_question_and_hypotheses.md","Formalização científica"],["Relatório de baselines","docs/17_aslib_sat12_baselines_report.md","Etapas 1 a 4"],["Auditoria pós-execução","docs/18_sat12_post_execution_scientific_audit.md","Revisão crítica dos resultados"],["Arquitetura","docs/ARQUITETURA_TAI_LAB.md","Backend, frontend, banco"],["Roadmap e perspectiva quântica","docs/21_scientific_roadmap_and_quantum_perspective.md","Etapas 1 a 3"],["Resultados brutos (JSON)","experiments/aslib_sat12_baselines_results.json","Artefato do runner"]]
+.forEach(([t,p,s])=>$("#links").insertAdjacentHTML("beforeend",`<a href="${R+p}" rel="noopener">${t} ↗<small>${s}</small></a>`));
+// ---- easter egg ----
+const toast=$("#toast");let tm;
+function egg(){toast.innerHTML="Marechal-do-Ar Casimiro Montenegro Filho (1904–2000), idealizador do ITA. Quem sonhou um instituto no cerro de São José dos Campos ensinou que o céu é só o começo. ✦";toast.classList.add("on");clearTimeout(tm);tm=setTimeout(()=>toast.classList.remove("on"),6500)}
+$("#cmf").onclick=egg;
+console.log("%c✦ TAI Lab — para quem olha o código: obrigado, Marechal Casimiro Montenegro Filho.","color:#35e0ff");
+</script>
+</body>
+</html>
