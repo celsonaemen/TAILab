@@ -125,7 +125,7 @@ export function EvidenceSection() {
             loop
             muted
             playsInline
-            preload="metadata"
+            preload="auto"
             aria-hidden="true"
           />
           <div className="math-stage-scrim" aria-hidden="true" />

@@ -6,7 +6,6 @@ import { Navbar } from "./components/Navbar";
 import { SatMatrixCanvas } from "./components/SatMatrixCanvas";
 import { ScrollProgressBar } from "./components/ScrollProgressBar";
 import { SpaceBackgroundVideo } from "./components/SpaceBackgroundVideo";
-import { StarfieldCanvas } from "./components/StarfieldCanvas";
 import { TspDemo } from "./components/TspDemo";
 import { DOC_ITEMS, ROADMAP_STAGES } from "./data/labData";
 
@@ -23,7 +22,6 @@ export function App() {
     <>
       <ScrollProgressBar />
       <SpaceBackgroundVideo />
-      <StarfieldCanvas />
       <Navbar />
 
       <header className="hero">

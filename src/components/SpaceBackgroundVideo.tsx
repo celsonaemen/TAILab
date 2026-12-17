@@ -10,7 +10,7 @@ export function SpaceBackgroundVideo() {
         loop
         muted
         playsInline
-        preload="metadata"
+        preload="auto"
       />
       <div className="space-bg-scrim" />
     </div>
