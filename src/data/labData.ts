@@ -184,9 +184,9 @@ export const DOC_ITEMS: readonly DocItem[] = [
   { title: "README", path: "README.md", summary: "Visão geral e execução" },
   { title: "Protocolo experimental", path: "docs/14_experimental_protocol.md", summary: "SAT12-ALL v1.0 Rev. 1" },
   { title: "Pergunta e hipóteses", path: "docs/13_research_question_and_hypotheses.md", summary: "Formalização científica" },
-  { title: "Relatório de baselines", path: "docs/17_aslib_sat12_baselines_report.md", summary: "Etapas 1 a 4" },
+  { title: "Relatório de baselines (v2)", path: "docs/19_sat12_baseline_alignment_report.md", summary: "Etapas 1 a 4 alinhadas" },
   { title: "Auditoria pós-execução", path: "docs/18_sat12_post_execution_scientific_audit.md", summary: "Revisão crítica dos resultados" },
-  { title: "Arquitetura", path: "docs/ARQUITETURA_TAI_LAB.md", summary: "Backend, frontend, banco" },
+  { title: "Protocolo Etapa 5 (LLM)", path: "docs/20_sat12_llm_experimental_protocol.md", summary: "Especificação v2.1-candidate" },
   { title: "Roadmap e perspectiva quântica", path: "docs/21_scientific_roadmap_and_quantum_perspective.md", summary: "Etapas 1 a 3" },
-  { title: "Resultados brutos (JSON)", path: "experiments/aslib_sat12_baselines_results.json", summary: "Artefato do runner" },
+  { title: "Resultados brutos v2 (JSON)", path: "experiments/aslib_sat12_baselines_results_v2_aligned.json", summary: "Artefato oficial alinhado" },
 ];

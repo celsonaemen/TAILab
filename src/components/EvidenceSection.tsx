@@ -113,7 +113,7 @@ export function EvidenceSection() {
 
         <h3 style={{ marginTop: 40 }}>Por família</h3>
         <p className="mut">
-          Na execução de referência atualizada, o RF-EPM tem PAR10 pior que o SBS em 14 das 18 famílias e melhor nas 4 restantes. A figura por família será publicada após a verificação dos valores brutos desta execução; os valores da execução anterior foram retirados para não misturar execuções.
+          Na execução de referência atualizada (<code>v2</code> alinhada, <code>docs/19</code>), o RF-EPM tem PAR10 pior que o SBS em 14 das 18 famílias e melhor nas 4 restantes (<code>bioinformatics_haplotyping</code>, <code>diagnosis_abduction</code>, <code>software_verification_termination</code> e <code>subgraph_isomorphism_sgi</code>). A tabela completa das 18 famílias está registrada em <code>docs/19_sat12_baseline_alignment_report.md</code> e disponível mediante solicitação.
         </p>
 
         <h3 style={{ marginTop: 40 }}>Fundamentos formais</h3>
