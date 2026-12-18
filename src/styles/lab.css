@@ -21,7 +21,9 @@ html {
   overflow-x: clip;
 }
 
-*, *::before, *::after {
+*,
+*::before,
+*::after {
   box-sizing: inherit;
 }
 
@@ -71,7 +73,7 @@ a:hover {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  filter: blur(3px) brightness(0.68);
+  filter: blur(3px) brightness(1.90);
   transform: scale(1.06);
 }
 
@@ -79,15 +81,15 @@ a:hover {
   content: "";
   position: absolute;
   inset: 0;
-  background: radial-gradient(
-    circle at 50% 25%,
-    rgba(5, 8, 15, 0.56),
-    rgba(5, 8, 15, 0.84) 75%
-  );
+  background: radial-gradient(circle at 50% 25%,
+      rgba(5, 8, 15, 0.56),
+      rgba(5, 8, 15, 0.84) 75%);
   pointer-events: none;
 }
 
-main, header, footer {
+main,
+header,
+footer {
   position: relative;
   z-index: 1;
   min-width: 0;
@@ -264,7 +266,7 @@ section {
   width: 100%;
 }
 
-.hero .grid > * {
+.hero .grid>* {
   min-width: 0;
 }
 
@@ -356,12 +358,12 @@ section {
   overflow: hidden;
 }
 
-.axes > div {
+.axes>div {
   padding: 26px;
   background: #0a102080;
 }
 
-.axes > div + div {
+.axes>div+div {
   border-left: 1px solid var(--line);
 }
 
@@ -523,13 +525,11 @@ section {
 .dv {
   height: 14px;
   position: relative;
-  background: linear-gradient(
-    90deg,
-    transparent calc(50% - 0.5px),
-    #2a3a5c calc(50% - 0.5px),
-    #2a3a5c calc(50% + 0.5px),
-    transparent 0
-  );
+  background: linear-gradient(90deg,
+      transparent calc(50% - 0.5px),
+      #2a3a5c calc(50% - 0.5px),
+      #2a3a5c calc(50% + 0.5px),
+      transparent 0);
 }
 
 .dv i {
@@ -560,7 +560,8 @@ table {
   margin: 14px 0;
 }
 
-th, td {
+th,
+td {
   text-align: left;
   padding: 9px 10px;
   border-bottom: 1px solid var(--line);
@@ -571,7 +572,8 @@ th {
   font-weight: 500;
 }
 
-td.n, th.n {
+td.n,
+th.n {
   text-align: right;
   font-family: "JetBrains Mono", monospace;
 }
@@ -603,12 +605,12 @@ td.n, th.n {
   background: linear-gradient(90deg, var(--grn), var(--cy) 40%, #34456b);
 }
 
-.tl > div {
+.tl>div {
   padding-top: 34px;
   position: relative;
 }
 
-.tl > div::before {
+.tl>div::before {
   content: "";
   position: absolute;
   top: 2px;
@@ -812,6 +814,7 @@ math {
 }
 
 @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+
   nav .wrap,
   .btn,
   .flow button,
@@ -821,6 +824,7 @@ math {
 }
 
 @media (max-width: 820px) {
+
   .hero .grid,
   .two,
   .axes,
@@ -830,7 +834,7 @@ math {
     grid-template-columns: minmax(0, 1fr);
   }
 
-  .axes > div + div {
+  .axes>div+div {
     border-left: 0;
     border-top: 1px solid var(--line);
   }
@@ -884,6 +888,7 @@ math {
     animation: none !important;
     transition: none !important;
   }
+
   html {
     scroll-behavior: auto;
   }
