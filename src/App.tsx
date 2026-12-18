@@ -201,17 +201,17 @@ export function App() {
             <ol className="mut" style={{ paddingLeft: 20, fontSize: 14.5 }}>
               <li>
                 Bischl, B. et al. <i>ASlib: A Benchmark Library for Algorithm Selection.</i> Artificial Intelligence, 237, 41–58, 2016.{" "}
-                <a href="https://arxiv.org/abs/1506.02465" rel="noopener">arXiv:1506.02465 ↗</a>
+                <a href="https://arxiv.org/abs/1506.02465" target="_blank" rel="noopener noreferrer">arXiv:1506.02465 ↗</a>
               </li>
               <li>
                 Kerschke, P., Hoos, H. H., Neumann, F., Trautmann, H. <i>Automated Algorithm Selection: Survey and Perspectives.</i> Evolutionary Computation, 27(1), 3–45, 2019.{" "}
-                <a href="https://arxiv.org/abs/1811.11597" rel="noopener">arXiv:1811.11597 ↗</a>
+                <a href="https://arxiv.org/abs/1811.11597" target="_blank" rel="noopener noreferrer">arXiv:1811.11597 ↗</a>
               </li>
               <li>
                 Rice, J. R. <i>The Algorithm Selection Problem.</i> Advances in Computers, 15, 65–118, 1976.
               </li>
               <li>
-                ASlib: <a href="https://github.com/coseal/aslib_data" rel="noopener">github.com/coseal/aslib_data ↗</a>
+                ASlib: <a href="https://github.com/coseal/aslib_data" target="_blank" rel="noopener noreferrer">github.com/coseal/aslib_data ↗</a>
               </li>
             </ol>
           </div>
@@ -237,15 +237,20 @@ export function App() {
 
       <footer>
         <div className="wrap">
-          TAI Lab · Trustworthy Algorithmic Intelligence Lab · Celso Naemen, 2026
-          <button
-            id="cmf"
-            type="button"
-            aria-label="Uma estrela escondida"
-            onClick={() => setToastVisible(true)}
-          >
-            ✦
-          </button>
+          <div>
+            TAI Lab · Trustworthy Algorithmic Intelligence Lab · Celso Naemen, 2026
+            <button
+              id="cmf"
+              type="button"
+              aria-label="Uma estrela escondida"
+              onClick={() => setToastVisible(true)}
+            >
+              ✦
+            </button>
+          </div>
+          <p style={{ marginTop: 8, fontSize: 12.5 }}>
+            Privacidade (LGPD): página estática informativa. Não utiliza cookies, não coleta dados pessoais e não executa rastreamento no navegador; apenas os logs padrão de acesso HTTP da hospedagem (Vercel) são processados para entrega da página.
+          </p>
         </div>
       </footer>
       <div id="toast" role="status" className={toastVisible ? "on" : undefined}>
