@@ -67,26 +67,12 @@ a:hover {
   background: var(--bg);
 }
 
-@keyframes spaceDrift {
-  0% {
-    transform: translate3d(-1.5%, -1.5%, 0) scale(1.08);
-  }
-  50% {
-    transform: translate3d(1.5%, 0.5%, 0) scale(1.14);
-  }
-  100% {
-    transform: translate3d(-0.5%, 1.5%, 0) scale(1.1);
-  }
-}
-
-.space-bg-img {
+.space-bg-video {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  opacity: 0.72;
+  opacity: 0.78;
   filter: saturate(1.15) contrast(1.06);
-  will-change: transform;
-  animation: spaceDrift 90s ease-in-out infinite alternate;
 }
 
 .space-bg-scrim {
