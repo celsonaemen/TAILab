@@ -25,7 +25,6 @@ export function SpaceBackgroundVideo() {
         playsInline
         preload="auto"
       />
-      <div className="space-bg-scrim" />
     </div>
   );
 }
